@@ -46,7 +46,7 @@ spec:
       containers:
         - name: devsecops-app
 
-          image: 730335309272.dkr.ecr.eu-north-1.amazonaws.com/devsecops-app@sha256:b966316be8b5fe34a9cc5682ec412d8249fcfc3e7ea671f6dd5e62019111f1f4
+          image: 730335309272.dkr.ecr.eu-north-1.amazonaws.com/devsecops-app@sha256:61f369839384fa3dec03a1f1e9b96190b2122eee48eafc9f67f1b207f10ec88f
 
           imagePullPolicy: IfNotPresent
 
