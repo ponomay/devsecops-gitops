@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+kubeconfig
+kubeconfig.*
+.aws/
+.kube/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+
+# Local reports
+reports/
+
+# IDE
+.idea/
+.vscode/
